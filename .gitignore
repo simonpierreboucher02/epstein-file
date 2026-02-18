@@ -1,0 +1,24 @@
+# Dependencies
+app/node_modules/
+node_modules/
+
+# Build output
+app/dist/
+
+# PDF documents (too large for git)
+documents/
+
+# OCR output text files (can be regenerated)
+ocr-output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Temp files
+/tmp/
+*.log

@@ -1,0 +1,4896 @@
+{
+  "nodes": [
+    {
+      "id": "Jeffrey Epstein",
+      "name": "Jeffrey Epstein",
+      "count": 1353,
+      "docCount": 24
+    },
+    {
+      "id": "Ghislaine Maxwell",
+      "name": "Ghislaine Maxwell",
+      "count": 975,
+      "docCount": 12
+    },
+    {
+      "id": "Virginia Roberts Giuffre",
+      "name": "Virginia Roberts Giuffre",
+      "count": 744,
+      "docCount": 9
+    },
+    {
+      "id": "Sigrid McCawley",
+      "name": "Sigrid McCawley",
+      "count": 313,
+      "docCount": 6
+    },
+    {
+      "id": "Prince Andrew",
+      "name": "Prince Andrew",
+      "count": 226,
+      "docCount": 8
+    },
+    {
+      "id": "Sarah Kellen",
+      "name": "Sarah Kellen",
+      "count": 150,
+      "docCount": 7
+    },
+    {
+      "id": "Alan Dershowitz",
+      "name": "Alan Dershowitz",
+      "count": 141,
+      "docCount": 12
+    },
+    {
+      "id": "Sharon Churcher",
+      "name": "Sharon Churcher",
+      "count": 110,
+      "docCount": 4
+    },
+    {
+      "id": "Bill Clinton",
+      "name": "Bill Clinton",
+      "count": 102,
+      "docCount": 8
+    },
+    {
+      "id": "David Boies",
+      "name": "David Boies",
+      "count": 93,
+      "docCount": 5
+    },
+    {
+      "id": "Emmy Taylor",
+      "name": "Emmy Taylor",
+      "count": 70,
+      "docCount": 5
+    },
+    {
+      "id": "Nadia Marcinkova",
+      "name": "Nadia Marcinkova",
+      "count": 68,
+      "docCount": 6
+    },
+    {
+      "id": "Juan Alessi",
+      "name": "Juan Alessi",
+      "count": 67,
+      "docCount": 5
+    },
+    {
+      "id": "Philip Barden",
+      "name": "Philip Barden",
+      "count": 64,
+      "docCount": 4
+    },
+    {
+      "id": "Alfredo Rodriguez",
+      "name": "Alfredo Rodriguez",
+      "count": 57,
+      "docCount": 6
+    },
+    {
+      "id": "Brad Edwards",
+      "name": "Brad Edwards",
+      "count": 55,
+      "docCount": 8
+    },
+    {
+      "id": "Paul Cassell",
+      "name": "Paul Cassell",
+      "count": 55,
+      "docCount": 9
+    },
+    {
+      "id": "Ellen Brockman",
+      "name": "Ellen Brockman",
+      "count": 55,
+      "docCount": 2
+    },
+    {
+      "id": "Tony Figueroa",
+      "name": "Tony Figueroa",
+      "count": 54,
+      "docCount": 4
+    },
+    {
+      "id": "Personnel Search",
+      "name": "Personnel Search",
+      "count": 54,
+      "docCount": 1
+    },
+    {
+      "id": "Identification Mark",
+      "name": "Identification Mark",
+      "count": 54,
+      "docCount": 1
+    },
+    {
+      "id": "Jean Luc",
+      "name": "Jean Luc",
+      "count": 53,
+      "docCount": 5
+    },
+    {
+      "id": "Revised Supplemental",
+      "name": "Revised Supplemental",
+      "count": 53,
+      "docCount": 2
+    },
+    {
+      "id": "Email Sent",
+      "name": "Email Sent",
+      "count": 52,
+      "docCount": 1
+    },
+    {
+      "id": "Criminal Division",
+      "name": "Criminal Division",
+      "count": 50,
+      "docCount": 2
+    },
+    {
+      "id": "Baggage Examination",
+      "name": "Baggage Examination",
+      "count": 50,
+      "docCount": 1
+    },
+    {
+      "id": "Respectfully Submitted",
+      "name": "Respectfully Submitted",
+      "count": 49,
+      "docCount": 7
+    },
+    {
+      "id": "Meredith Schultz",
+      "name": "Meredith Schultz",
+      "count": 49,
+      "docCount": 4
+    },
+    {
+      "id": "Issue Country",
+      "name": "Issue Country",
+      "count": 49,
+      "docCount": 1
+    },
+    {
+      "id": "President Clinton",
+      "name": "President Clinton",
+      "count": 48,
+      "docCount": 7
+    },
+    {
+      "id": "Incident Report",
+      "name": "Incident Report",
+      "count": 48,
+      "docCount": 4
+    },
+    {
+      "id": "Salt Lake",
+      "name": "Salt Lake",
+      "count": 48,
+      "docCount": 6
+    },
+    {
+      "id": "Washington Post",
+      "name": "Washington Post",
+      "count": 47,
+      "docCount": 4
+    },
+    {
+      "id": "Sky Roberts",
+      "name": "Sky Roberts",
+      "count": 47,
+      "docCount": 4
+    },
+    {
+      "id": "Daily Mail",
+      "name": "Daily Mail",
+      "count": 46,
+      "docCount": 6
+    },
+    {
+      "id": "Police Department",
+      "name": "Police Department",
+      "count": 45,
+      "docCount": 7
+    },
+    {
+      "id": "Johanna Sjoberg",
+      "name": "Johanna Sjoberg",
+      "count": 45,
+      "docCount": 5
+    },
+    {
+      "id": "Rights Act",
+      "name": "Rights Act",
+      "count": 41,
+      "docCount": 11
+    },
+    {
+      "id": "Lago Club",
+      "name": "Lago Club",
+      "count": 41,
+      "docCount": 4
+    },
+    {
+      "id": "Common Interest",
+      "name": "Common Interest",
+      "count": 41,
+      "docCount": 4
+    },
+    {
+      "id": "Lexington Ave",
+      "name": "Lexington Ave",
+      "count": 40,
+      "docCount": 3
+    },
+    {
+      "id": "Electronic Filing",
+      "name": "Electronic Filing",
+      "count": 40,
+      "docCount": 5
+    },
+    {
+      "id": "Sandra Townsend",
+      "name": "Sandra Townsend",
+      "count": 40,
+      "docCount": 1
+    },
+    {
+      "id": "Registered Professional",
+      "name": "Registered Professional",
+      "count": 39,
+      "docCount": 3
+    },
+    {
+      "id": "Certified Realtime",
+      "name": "Certified Realtime",
+      "count": 39,
+      "docCount": 3
+    },
+    {
+      "id": "Yes Negative",
+      "name": "Yes Negative",
+      "count": 39,
+      "docCount": 1
+    },
+    {
+      "id": "Donald Trump",
+      "name": "Donald Trump",
+      "count": 38,
+      "docCount": 10
+    },
+    {
+      "id": "Nicole Simmons",
+      "name": "Nicole Simmons",
+      "count": 36,
+      "docCount": 4
+    },
+    {
+      "id": "Robert Giuffre",
+      "name": "Robert Giuffre",
+      "count": 36,
+      "docCount": 4
+    },
+    {
+      "id": "Emmy Tayler",
+      "name": "Emmy Tayler",
+      "count": 36,
+      "docCount": 2
+    },
+    {
+      "id": "Ghislane Maxwell",
+      "name": "Ghislane Maxwell",
+      "count": 34,
+      "docCount": 3
+    },
+    {
+      "id": "Charitable Fund",
+      "name": "Charitable Fund",
+      "count": 34,
+      "docCount": 1
+    },
+    {
+      "id": "Rinaldo Rizzo",
+      "name": "Rinaldo Rizzo",
+      "count": 34,
+      "docCount": 3
+    },
+    {
+      "id": "British Railways",
+      "name": "British Railways",
+      "count": 33,
+      "docCount": 1
+    },
+    {
+      "id": "Quinney College",
+      "name": "Quinney College",
+      "count": 33,
+      "docCount": 6
+    },
+    {
+      "id": "Did Maxwell",
+      "name": "Did Maxwell",
+      "count": 32,
+      "docCount": 3
+    },
+    {
+      "id": "Judge July",
+      "name": "Judge July",
+      "count": 31,
+      "docCount": 2
+    },
+    {
+      "id": "Brittany Henderson",
+      "name": "Brittany Henderson",
+      "count": 31,
+      "docCount": 5
+    },
+    {
+      "id": "Client Common",
+      "name": "Client Common",
+      "count": 31,
+      "docCount": 4
+    },
+    {
+      "id": "Health Care",
+      "name": "Health Care",
+      "count": 31,
+      "docCount": 2
+    },
+    {
+      "id": "Les Wexner",
+      "name": "Les Wexner",
+      "count": 31,
+      "docCount": 7
+    },
+    {
+      "id": "Did Ghislaine",
+      "name": "Did Ghislaine",
+      "count": 31,
+      "docCount": 3
+    },
+    {
+      "id": "United Kingdom",
+      "name": "United Kingdom",
+      "count": 30,
+      "docCount": 5
+    },
+    {
+      "id": "Acuity Reputation",
+      "name": "Acuity Reputation",
+      "count": 30,
+      "docCount": 3
+    },
+    {
+      "id": "Wexner Family",
+      "name": "Wexner Family",
+      "count": 30,
+      "docCount": 1
+    },
+    {
+      "id": "Kelli Ann",
+      "name": "Kelli Ann",
+      "count": 30,
+      "docCount": 3
+    },
+    {
+      "id": "Stan Pottinger",
+      "name": "Stan Pottinger",
+      "count": 29,
+      "docCount": 2
+    },
+    {
+      "id": "Email From",
+      "name": "Email From",
+      "count": 29,
+      "docCount": 1
+    },
+    {
+      "id": "Defense Counsel",
+      "name": "Defense Counsel",
+      "count": 28,
+      "docCount": 2
+    },
+    {
+      "id": "Bradley Edwards",
+      "name": "Bradley Edwards",
+      "count": 28,
+      "docCount": 8
+    },
+    {
+      "id": "Julie Brown",
+      "name": "Julie Brown",
+      "count": 27,
+      "docCount": 6
+    },
+    {
+      "id": "Does Not",
+      "name": "Does Not",
+      "count": 27,
+      "docCount": 5
+    },
+    {
+      "id": "Landings Remarks",
+      "name": "Landings Remarks",
+      "count": 27,
+      "docCount": 1
+    },
+    {
+      "id": "Jane Does",
+      "name": "Jane Does",
+      "count": 26,
+      "docCount": 7
+    },
+    {
+      "id": "Jack Goldberger",
+      "name": "Jack Goldberger",
+      "count": 26,
+      "docCount": 4
+    },
+    {
+      "id": "Brenda Rodriguez",
+      "name": "Brenda Rodriguez",
+      "count": 26,
+      "docCount": 4
+    },
+    {
+      "id": "Judge Marra",
+      "name": "Judge Marra",
+      "count": 26,
+      "docCount": 5
+    },
+    {
+      "id": "Thomson Reuters",
+      "name": "Thomson Reuters",
+      "count": 26,
+      "docCount": 1
+    },
+    {
+      "id": "Government Works",
+      "name": "Government Works",
+      "count": 26,
+      "docCount": 1
+    },
+    {
+      "id": "David Rodgers",
+      "name": "David Rodgers",
+      "count": 25,
+      "docCount": 3
+    },
+    {
+      "id": "Prosecution Agreement",
+      "name": "Prosecution Agreement",
+      "count": 24,
+      "docCount": 6
+    },
+    {
+      "id": "Daily News",
+      "name": "Daily News",
+      "count": 24,
+      "docCount": 8
+    },
+    {
+      "id": "Objections Fail",
+      "name": "Objections Fail",
+      "count": 24,
+      "docCount": 1
+    },
+    {
+      "id": "Producing Party",
+      "name": "Producing Party",
+      "count": 24,
+      "docCount": 1
+    },
+    {
+      "id": "See Doc",
+      "name": "See Doc",
+      "count": 24,
+      "docCount": 3
+    },
+    {
+      "id": "Midland Motor",
+      "name": "Midland Motor",
+      "count": 23,
+      "docCount": 1
+    },
+    {
+      "id": "Wexner Foundation",
+      "name": "Wexner Foundation",
+      "count": 23,
+      "docCount": 2
+    },
+    {
+      "id": "Concerning Punitive",
+      "name": "Concerning Punitive",
+      "count": 23,
+      "docCount": 1
+    },
+    {
+      "id": "Police Report",
+      "name": "Police Report",
+      "count": 22,
+      "docCount": 5
+    },
+    {
+      "id": "Your Attorneys",
+      "name": "Your Attorneys",
+      "count": 22,
+      "docCount": 2
+    },
+    {
+      "id": "Jeffrey Pagliuca",
+      "name": "Jeffrey Pagliuca",
+      "count": 22,
+      "docCount": 4
+    },
+    {
+      "id": "Legal Assistants",
+      "name": "Legal Assistants",
+      "count": 22,
+      "docCount": 2
+    },
+    {
+      "id": "Address Smccawley",
+      "name": "Address Smccawley",
+      "count": 22,
+      "docCount": 1
+    },
+    {
+      "id": "Martin Weinberg",
+      "name": "Martin Weinberg",
+      "count": 21,
+      "docCount": 7
+    },
+    {
+      "id": "See Fed",
+      "name": "See Fed",
+      "count": 21,
+      "docCount": 7
+    },
+    {
+      "id": "Cindy Lopez",
+      "name": "Cindy Lopez",
+      "count": 21,
+      "docCount": 4
+    },
+    {
+      "id": "Your Honor",
+      "name": "Your Honor",
+      "count": 21,
+      "docCount": 2
+    },
+    {
+      "id": "Receiving Party",
+      "name": "Receiving Party",
+      "count": 21,
+      "docCount": 1
+    },
+    {
+      "id": "Growing Together",
+      "name": "Growing Together",
+      "count": 21,
+      "docCount": 4
+    },
+    {
+      "id": "District Judge",
+      "name": "District Judge",
+      "count": 20,
+      "docCount": 9
+    }
+  ],
+  "links": [
+    {
+      "source": "Alan Dershowitz",
+      "target": "Jeffrey Epstein",
+      "weight": 11
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Rights Act",
+      "weight": 11
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Jeffrey Epstein",
+      "weight": 11
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Jeffrey Epstein",
+      "weight": 10
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Ghislaine Maxwell",
+      "weight": 10
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Paul Cassell",
+      "weight": 9
+    },
+    {
+      "source": "District Judge",
+      "target": "Jeffrey Epstein",
+      "weight": 9
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Rights Act",
+      "weight": 9
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 9
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 9
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 9
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Jeffrey Epstein",
+      "weight": 8
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Paul Cassell",
+      "weight": 8
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Daily News",
+      "weight": 8
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Donald Trump",
+      "weight": 8
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Jeffrey Epstein",
+      "weight": 8
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Jeffrey Epstein",
+      "weight": 8
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Rights Act",
+      "weight": 8
+    },
+    {
+      "source": "Daily News",
+      "target": "Jeffrey Epstein",
+      "weight": 8
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Rights Act",
+      "weight": 8
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Prince Andrew",
+      "weight": 8
+    },
+    {
+      "source": "Jane Does",
+      "target": "Jeffrey Epstein",
+      "weight": 7
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "President Clinton",
+      "weight": 7
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Martin Weinberg",
+      "weight": 7
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Bill Clinton",
+      "weight": 7
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Bradley Edwards",
+      "weight": 7
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Donald Trump",
+      "weight": 7
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "See Fed",
+      "weight": 7
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Daily News",
+      "weight": 7
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Daily News",
+      "weight": 7
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Police Department",
+      "weight": 7
+    },
+    {
+      "source": "Daily News",
+      "target": "Donald Trump",
+      "weight": 7
+    },
+    {
+      "source": "Daily News",
+      "target": "Rights Act",
+      "weight": 7
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Police Department",
+      "weight": 7
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "See Fed",
+      "weight": 7
+    },
+    {
+      "source": "Police Department",
+      "target": "Rights Act",
+      "weight": 7
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Prince Andrew",
+      "weight": 7
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Prince Andrew",
+      "weight": 7
+    },
+    {
+      "source": "Daily News",
+      "target": "Ghislaine Maxwell",
+      "weight": 7
+    },
+    {
+      "source": "Daily News",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 7
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Prince Andrew",
+      "weight": 7
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Prince Andrew",
+      "weight": 7
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Respectfully Submitted",
+      "weight": 7
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Sarah Kellen",
+      "weight": 7
+    },
+    {
+      "source": "Rights Act",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 7
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Jane Does",
+      "weight": 6
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "President Clinton",
+      "weight": 6
+    },
+    {
+      "source": "Jane Does",
+      "target": "Paul Cassell",
+      "weight": 6
+    },
+    {
+      "source": "Paul Cassell",
+      "target": "President Clinton",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Julie Brown",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Police Department",
+      "weight": 6
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Bradley Edwards",
+      "weight": 6
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Police Department",
+      "weight": 6
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "See Fed",
+      "weight": 6
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Donald Trump",
+      "weight": 6
+    },
+    {
+      "source": "Daily News",
+      "target": "Police Department",
+      "weight": 6
+    },
+    {
+      "source": "Daily News",
+      "target": "See Fed",
+      "weight": 6
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Police Department",
+      "weight": 6
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Donald Trump",
+      "target": "See Fed",
+      "weight": 6
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Julie Brown",
+      "weight": 6
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Prosecution Agreement",
+      "weight": 6
+    },
+    {
+      "source": "Martin Weinberg",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Prosecution Agreement",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Rights Act",
+      "target": "See Fed",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Alfredo Rodriguez",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Brad Edwards",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Daily Mail",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Jane Does",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Paul Cassell",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Quinney College",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Respectfully Submitted",
+      "weight": 6
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Salt Lake",
+      "weight": 6
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Brad Edwards",
+      "weight": 6
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Bradley Edwards",
+      "weight": 6
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Daily News",
+      "weight": 6
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Ghislaine Maxwell",
+      "weight": 6
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Jeffrey Epstein",
+      "weight": 6
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Paul Cassell",
+      "weight": 6
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Daily Mail",
+      "weight": 6
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Ghislaine Maxwell",
+      "weight": 6
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Bradley Edwards",
+      "weight": 6
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Daily News",
+      "weight": 6
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Ghislaine Maxwell",
+      "weight": 6
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Ghislaine Maxwell",
+      "weight": 6
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Nadia Marcinkova",
+      "weight": 6
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Paul Cassell",
+      "weight": 6
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Daily News",
+      "weight": 6
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Donald Trump",
+      "weight": 6
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Ghislaine Maxwell",
+      "weight": 6
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Jeffrey Epstein",
+      "weight": 6
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Prince Andrew",
+      "weight": 6
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Daily News",
+      "target": "Paul Cassell",
+      "weight": 6
+    },
+    {
+      "source": "Daily News",
+      "target": "Prince Andrew",
+      "weight": 6
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Ghislaine Maxwell",
+      "weight": 6
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Jane Does",
+      "weight": 6
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Paul Cassell",
+      "weight": 6
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Quinney College",
+      "weight": 6
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Salt Lake",
+      "weight": 6
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "See Fed",
+      "weight": 6
+    },
+    {
+      "source": "Jane Does",
+      "target": "Prince Andrew",
+      "weight": 6
+    },
+    {
+      "source": "Jane Does",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Nadia Marcinkova",
+      "weight": 6
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Quinney College",
+      "weight": 6
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Respectfully Submitted",
+      "weight": 6
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Salt Lake",
+      "weight": 6
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Sigrid McCawley",
+      "weight": 6
+    },
+    {
+      "source": "Nadia Marcinkova",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Paul Cassell",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Paul Cassell",
+      "target": "Sigrid McCawley",
+      "weight": 6
+    },
+    {
+      "source": "Paul Cassell",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Prince Andrew",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Prince Andrew",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Quinney College",
+      "target": "Rights Act",
+      "weight": 6
+    },
+    {
+      "source": "Quinney College",
+      "target": "Salt Lake",
+      "weight": 6
+    },
+    {
+      "source": "Rights Act",
+      "target": "Salt Lake",
+      "weight": 6
+    },
+    {
+      "source": "See Fed",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 6
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Les Wexner",
+      "weight": 6
+    },
+    {
+      "source": "Jane Does",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "District Judge",
+      "target": "Martin Weinberg",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Brittany Henderson",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Martin Weinberg",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Brittany Henderson",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Martin Weinberg",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Brittany Henderson",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Martin Weinberg",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Prosecution Agreement",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Daily News",
+      "weight": 5
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Donald Trump",
+      "weight": 5
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Jeffrey Epstein",
+      "weight": 5
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Martin Weinberg",
+      "weight": 5
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Martin Weinberg",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Does Not",
+      "target": "Jeffrey Epstein",
+      "weight": 5
+    },
+    {
+      "source": "Does Not",
+      "target": "Martin Weinberg",
+      "weight": 5
+    },
+    {
+      "source": "Does Not",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Martin Weinberg",
+      "weight": 5
+    },
+    {
+      "source": "Donald Trump",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Julie Brown",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Martin Weinberg",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Martin Weinberg",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Martin Weinberg",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Police Department",
+      "target": "President Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Police Department",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "President Clinton",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "President Clinton",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Emmy Taylor",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Jean Luc",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Juan Alessi",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Judge Marra",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Nadia Marcinkova",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Bill Clinton",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Daily Mail",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Donald Trump",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Emmy Taylor",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Jane Does",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Juan Alessi",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Judge Marra",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Nadia Marcinkova",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Brad Edwards",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Emmy Taylor",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Jane Does",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Daily Mail",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Donald Trump",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Emmy Taylor",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Juan Alessi",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Judge Marra",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Nadia Marcinkova",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Daily Mail",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Emmy Taylor",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Jane Does",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Juan Alessi",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Judge Marra",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Sarah Kellen",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Emmy Taylor",
+      "weight": 5
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Jane Does",
+      "weight": 5
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Daily Mail",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Emmy Taylor",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Jane Does",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Juan Alessi",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Judge Marra",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Nadia Marcinkova",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "District Judge",
+      "target": "Donald Trump",
+      "weight": 5
+    },
+    {
+      "source": "District Judge",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "District Judge",
+      "target": "Sarah Kellen",
+      "weight": 5
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Emmy Taylor",
+      "weight": 5
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Jane Does",
+      "weight": 5
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Ghislaine Maxwell",
+      "weight": 5
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Respectfully Submitted",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Ghislaine Maxwell",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Jane Does",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Jeffrey Epstein",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Jean Luc",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Juan Alessi",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Judge Marra",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Nadia Marcinkova",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Jane Does",
+      "target": "Jean Luc",
+      "weight": 5
+    },
+    {
+      "source": "Jane Does",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Jane Does",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Jane Does",
+      "target": "Quinney College",
+      "weight": 5
+    },
+    {
+      "source": "Jane Does",
+      "target": "Respectfully Submitted",
+      "weight": 5
+    },
+    {
+      "source": "Jane Does",
+      "target": "Salt Lake",
+      "weight": 5
+    },
+    {
+      "source": "Jane Does",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Jean Luc",
+      "target": "Jeffrey Epstein",
+      "weight": 5
+    },
+    {
+      "source": "Jean Luc",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Jean Luc",
+      "target": "Quinney College",
+      "weight": 5
+    },
+    {
+      "source": "Jean Luc",
+      "target": "Respectfully Submitted",
+      "weight": 5
+    },
+    {
+      "source": "Jean Luc",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Jean Luc",
+      "target": "Salt Lake",
+      "weight": 5
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Johanna Sjoberg",
+      "weight": 5
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Juan Alessi",
+      "weight": 5
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Judge Marra",
+      "weight": 5
+    },
+    {
+      "source": "Jeffrey Epstein",
+      "target": "Police Report",
+      "weight": 5
+    },
+    {
+      "source": "Johanna Sjoberg",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Johanna Sjoberg",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Johanna Sjoberg",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Johanna Sjoberg",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Johanna Sjoberg",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Juan Alessi",
+      "target": "Judge Marra",
+      "weight": 5
+    },
+    {
+      "source": "Juan Alessi",
+      "target": "Nadia Marcinkova",
+      "weight": 5
+    },
+    {
+      "source": "Juan Alessi",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Juan Alessi",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Juan Alessi",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Juan Alessi",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Judge Marra",
+      "target": "Nadia Marcinkova",
+      "weight": 5
+    },
+    {
+      "source": "Judge Marra",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Judge Marra",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Judge Marra",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Judge Marra",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Martin Weinberg",
+      "target": "Police Report",
+      "weight": 5
+    },
+    {
+      "source": "Nadia Marcinkova",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Nadia Marcinkova",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Nadia Marcinkova",
+      "target": "Sarah Kellen",
+      "weight": 5
+    },
+    {
+      "source": "Nadia Marcinkova",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Nadia Marcinkova",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Paul Cassell",
+      "target": "Police Department",
+      "weight": 5
+    },
+    {
+      "source": "Paul Cassell",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Paul Cassell",
+      "target": "Sarah Kellen",
+      "weight": 5
+    },
+    {
+      "source": "Police Department",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Police Department",
+      "target": "Sarah Kellen",
+      "weight": 5
+    },
+    {
+      "source": "Police Department",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Police Report",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Prince Andrew",
+      "target": "Quinney College",
+      "weight": 5
+    },
+    {
+      "source": "Prince Andrew",
+      "target": "Respectfully Submitted",
+      "weight": 5
+    },
+    {
+      "source": "Prince Andrew",
+      "target": "Salt Lake",
+      "weight": 5
+    },
+    {
+      "source": "Prince Andrew",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Quinney College",
+      "target": "Respectfully Submitted",
+      "weight": 5
+    },
+    {
+      "source": "Quinney College",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Quinney College",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Respectfully Submitted",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Respectfully Submitted",
+      "target": "Salt Lake",
+      "weight": 5
+    },
+    {
+      "source": "Respectfully Submitted",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Rights Act",
+      "target": "Sarah Kellen",
+      "weight": 5
+    },
+    {
+      "source": "Rights Act",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Salt Lake",
+      "target": "See Fed",
+      "weight": 5
+    },
+    {
+      "source": "Salt Lake",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Sarah Kellen",
+      "target": "Sigrid McCawley",
+      "weight": 5
+    },
+    {
+      "source": "Sigrid McCawley",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Julie Brown",
+      "weight": 5
+    },
+    {
+      "source": "Julie Brown",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Les Wexner",
+      "weight": 5
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Les Wexner",
+      "weight": 5
+    },
+    {
+      "source": "Les Wexner",
+      "target": "Prince Andrew",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Les Wexner",
+      "weight": 5
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Les Wexner",
+      "weight": 5
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Les Wexner",
+      "weight": 5
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Les Wexner",
+      "weight": 5
+    },
+    {
+      "source": "Daily News",
+      "target": "Les Wexner",
+      "weight": 5
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Les Wexner",
+      "weight": 5
+    },
+    {
+      "source": "Les Wexner",
+      "target": "Paul Cassell",
+      "weight": 5
+    },
+    {
+      "source": "Les Wexner",
+      "target": "Rights Act",
+      "weight": 5
+    },
+    {
+      "source": "Les Wexner",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 5
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Does Not",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Jack Goldberger",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Prosecution Agreement",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Does Not",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Jack Goldberger",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Julie Brown",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Does Not",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Jack Goldberger",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Does Not",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Does Not",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Jack Goldberger",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Julie Brown",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Prosecution Agreement",
+      "weight": 4
+    },
+    {
+      "source": "Does Not",
+      "target": "Donald Trump",
+      "weight": 4
+    },
+    {
+      "source": "Does Not",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "Does Not",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Does Not",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Jack Goldberger",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Julie Brown",
+      "weight": 4
+    },
+    {
+      "source": "Jack Goldberger",
+      "target": "Jeffrey Epstein",
+      "weight": 4
+    },
+    {
+      "source": "Jack Goldberger",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "Jack Goldberger",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "Julie Brown",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "Martin Weinberg",
+      "target": "Prosecution Agreement",
+      "weight": 4
+    },
+    {
+      "source": "Police Department",
+      "target": "Prosecution Agreement",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Brenda Rodriguez",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Cindy Lopez",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Client Common",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Common Interest",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Alan Dershowitz",
+      "target": "Washington Post",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Brenda Rodriguez",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Brittany Henderson",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Cindy Lopez",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Client Common",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Common Interest",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Alfredo Rodriguez",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Brenda Rodriguez",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Cindy Lopez",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Client Common",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Common Interest",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Bill Clinton",
+      "target": "Washington Post",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Brenda Rodriguez",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Brittany Henderson",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Cindy Lopez",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Client Common",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Common Interest",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Brad Edwards",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Brenda Rodriguez",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Cindy Lopez",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Client Common",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Common Interest",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "District Judge",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Bradley Edwards",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Brittany Henderson",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Client Common",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Common Interest",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Daily Mail",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Daily News",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Donald Trump",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Emmy Taylor",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Ghislaine Maxwell",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Jane Does",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Jeffrey Epstein",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Johanna Sjoberg",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Paul Cassell",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Prince Andrew",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Brenda Rodriguez",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Client Common",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Common Interest",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Daily Mail",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Emmy Taylor",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Ghislaine Maxwell",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Jane Does",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Johanna Sjoberg",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Paul Cassell",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Prince Andrew",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Brittany Henderson",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Daily Mail",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Daily News",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Donald Trump",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Emmy Taylor",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Ghislaine Maxwell",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Jane Does",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Jeffrey Epstein",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Johanna Sjoberg",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Paul Cassell",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Prince Andrew",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "Cindy Lopez",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Common Interest",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Daily Mail",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Daily News",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Donald Trump",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Emmy Taylor",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Ghislaine Maxwell",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Jane Does",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Jeffrey Epstein",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Johanna Sjoberg",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Paul Cassell",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Prince Andrew",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Client Common",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Daily Mail",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Daily News",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Donald Trump",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Emmy Taylor",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Ghislaine Maxwell",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Jane Does",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Jeffrey Epstein",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Johanna Sjoberg",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Paul Cassell",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Prince Andrew",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Common Interest",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Daily Mail",
+      "target": "Washington Post",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "David Boies",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Daily News",
+      "target": "Washington Post",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Donald Trump",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Emmy Taylor",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Ghislaine Maxwell",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Jane Does",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Jeffrey Epstein",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Johanna Sjoberg",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Paul Cassell",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Prince Andrew",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "David Boies",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "District Judge",
+      "target": "Does Not",
+      "weight": 4
+    },
+    {
+      "source": "District Judge",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "District Judge",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "District Judge",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Does Not",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Electronic Filing",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Donald Trump",
+      "target": "Washington Post",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Emmy Taylor",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Jane Does",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Jeffrey Epstein",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Johanna Sjoberg",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Paul Cassell",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Prince Andrew",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Electronic Filing",
+      "target": "Virginia Roberts Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Salt Lake",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "See Fed",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Sigrid McCawley",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Emmy Taylor",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Growing Together",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Robert Giuffre",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Sarah Kellen",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Sharon Churcher",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Sky Roberts",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Tony Figueroa",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "United Kingdom",
+      "weight": 4
+    },
+    {
+      "source": "Ghislaine Maxwell",
+      "target": "Washington Post",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Incident Report",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Jane Does",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Jean Luc",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Jeffrey Epstein",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Jeffrey Pagliuca",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Johanna Sjoberg",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Juan Alessi",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Judge Marra",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Lago Club",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Martin Weinberg",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Meredith Schultz",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Nadia Marcinkova",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Nicole Simmons",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Paul Cassell",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Philip Barden",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Police Department",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Police Report",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "President Clinton",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Prince Andrew",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Quinney College",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Respectfully Submitted",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Rights Act",
+      "weight": 4
+    },
+    {
+      "source": "Growing Together",
+      "target": "Robert Giuffre",
+      "weight": 4
+    }
+  ]
+}
